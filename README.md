@@ -10,7 +10,7 @@ Kasal, debut, birthday, fiesta, Pasko. Isaksak ang camera at printer, pumili ng 
 [![I-download para sa Windows](https://img.shields.io/badge/I--download-Windows%20PC-2336D6?style=for-the-badge)](../../releases/latest)
 &nbsp;
 ![Windows 10 at 11](https://img.shields.io/badge/Windows-10%20at%2011-10153F?style=for-the-badge)
-![Version](https://img.shields.io/badge/version-1.1.0-10153F?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-1.1.1-10153F?style=for-the-badge)
 ![Offline](https://img.shields.io/badge/gumagana-offline-2336D6?style=for-the-badge)
 ![Free trial](https://img.shields.io/badge/FREE%20TRIAL-24%20oras-FFD91F?style=for-the-badge)
 
@@ -95,7 +95,7 @@ Kusang lumalabas ang pangalan ng event at petsa. Puwedeng ilagay ang **sariling 
 
 ## Paano mag-install
 
-1. Pindutin ang [**Releases**](../../releases/latest) at i-download ang `NgitiMo-Setup-1.1.0.exe` sa ilalim ng **Assets**.
+1. Pindutin ang [**Releases**](../../releases/latest) at i-download ang `NgitiMo-Setup-1.1.1.exe` sa ilalim ng **Assets**.
 2. Buksan ang file. Kapag lumabas ang *"Windows protected your PC"*, pindutin ang **More info**, tapos **Run anyway**.
 3. Buksan ang NgitiMo at pindutin ang **Simulan ang FREE TRIAL**. Kailangan ng internet dito lang.
 
