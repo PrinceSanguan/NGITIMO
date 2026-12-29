@@ -5,12 +5,12 @@
 # NgitiMo Photobooth
 
 **Photobooth app para sa Windows, gawa para sa mga event ng Pinoy.**<br>
-Kasal, debut, birthday, fiesta, Pasko. Isaksak ang camera at printer, pumili ng tema, at bukas na ang booth.
+Kasal, debut, birthday, fiesta, Pasko, Bagong Taon. Isaksak ang camera at printer, pumili ng tema, at bukas na ang booth.
 
 [![I-download para sa Windows](https://img.shields.io/badge/I--download-Windows%20PC-2336D6?style=for-the-badge)](../../releases/latest)
 &nbsp;
 ![Windows 10 at 11](https://img.shields.io/badge/Windows-10%20at%2011-10153F?style=for-the-badge)
-![Version](https://img.shields.io/badge/version-1.1.1-10153F?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-1.3.0-10153F?style=for-the-badge)
 ![Offline](https://img.shields.io/badge/gumagana-offline-2336D6?style=for-the-badge)
 ![Free trial](https://img.shields.io/badge/FREE%20TRIAL-24%20oras-FFD91F?style=for-the-badge)
 
@@ -23,10 +23,13 @@ Kasal, debut, birthday, fiesta, Pasko. Isaksak ang camera at printer, pumili ng 
 ## Bakit NgitiMo?
 
 - 🎪 **3 hakbang lang ang setup.** Camera, printer, unang event. Tapos isang malaking button: **Buksan ang booth**.
-- 🖨️ **Kusang nagpi-print.** Photo strip na 2×6 o postcard na 4×6, may bilang at limit ng papel.
+- 🖨️ **Kusang nagpi-print.** 11 layout na 2×6 at 4×6, may bilang at limit ng papel.
+- 🎨 **Sariling design, kahit libreng Canva.** I-upload ang PNG o JPG, at ang app ang hahanap ng pwesto ng mga litrato.
+- 📅 **May kalendaryo.** Isang malaking litrato at ang buong taon, may mga holiday ng Pilipinas.
 - 📱 **Makukuha ng bisita sa phone.** I-scan ang QR at i-download, kahit walang internet ang venue.
 - 🇵🇭 **Tagalog o English, buong app.** Isang setting lang para sa operator, sa bisita, at sa petsa sa litrato.
 - 🥸 **Stickers at sariling kulay.** Salamin, sombrero at bubble na dina-drag ng bisita, at LUT (.cube) galing Lightroom.
+- 🟩 **Green screen.** Maglatag ng berdeng tela, at ang bisita ang pipili ng background.
 - 🖼️ **Kita ang frame habang nagpo-pose.** Nasa loob ng border ang live ng camera, kahon kada kahon, kasama ang countdown sa TV.
 - 📲 **Remote sa cellphone.** TARA, layout, kulay, Ayos na, Print at QR, lahat mula sa phone ng operator.
 - 💸 **Isang bayad lang.** ₱999, habang-buhay sa isang PC, kasama ang lahat ng future update.
@@ -50,22 +53,41 @@ Bumubukas ang kurtina, at nakikita agad ng bisita ang sarili **sa loob ng frame*
 
 ## Mga tema
 
-<img src="readme/templates.png" alt="Anim na tema: Kasal, Debut, Birthday, Fiesta, Pasko, at Corporate" width="100%">
+<img src="readme/templates.png" alt="Walong tema: Kasal, Debut, Birthday, Fiesta, Pasko, Bagong Taon, Corporate, at Simple" width="100%">
 
-Kusang lumalabas ang pangalan ng event at petsa. Puwedeng ilagay ang **sariling logo**, o ang **sariling frame galing Canva**.
+Kusang lumalabas ang pangalan ng event at petsa. Sa **Simple**, ikaw ang pipili ng kulay ng papel at sulat, para sumunod sa motif. Puwede ring ilagay ang **sariling logo**, o ang **sariling frame galing Canva**.
+
+## Mga layout
+
+<img src="readme/layouts.png" alt="Mga bagong layout: strip na 2 kuha, 3 kuha, 6 na kuha, isang malaki, dalawang magkatabi, at may kalendaryo" width="100%">
+
+May 11 na layout mula 1 hanggang 6 na kuha. Kulang pa? Gumawa ng sarili mong layout na hanggang 9 na kuha: i-upload ang design na may berdeng kahon (`#00FF00`) o transparent na butas sa pwesto ng mga litrato.
 
 ## Mga feature
 
 ### 📷 Pagkuha
-- USB webcam, capture card (HDMI), at Canon gamit ang EOS Webcam Utility; tinuturo ng app kung bakit hindi lumalabas ang Canon
-- **Photo** (hanggang 4 na kuha), **GIF**, at **Boomerang**
+- USB webcam, capture card (HDMI), at Canon gamit ang EOS Webcam Utility, at Nikon gamit ang Nikon Webcam Utility; tinuturo ng app kung bakit hindi lumalabas ang Canon
+- **Photo** (hanggang 6 na kuha, o 9 sa sariling layout), **GIF**, at **Boomerang**
 - 7 kulay: Natural, B&W, Glam, Vintage, Warm, Cool, Pop, at hanggang 6 na sariling LUT (.cube)
-- 16 na stickers na dina-drag, pinapalaki at iniikot ng bisita
+- 16 na stickers na dina-drag, pinapalaki at iniikot ng bisita, at hanggang 12 na sarili mong sticker
 - Live sa loob ng frame habang kumukuha (kahon kada kahon), o ang dating malaking live view
+- Ulitin ang isang kuha lang, hindi ang buong set
+- **Green screen** na may 7 na kasamang background (beach, Paris, entablado, hardin, kalawakan, Pasko, fireworks) o sarili mong larawan, live habang nagpo-pose
+- **Makinis:** pampakinis ng kutis, kasabay ng kahit anong kulay
+- Kusang pinuputol ang itim na gilid ng video ng ilang DSLR (hal. Nikon), at may zoom
 - Kusang kumokonekta ulit kapag natanggal ang cable ng camera
 - Puwedeng patayo o pahiga ang camera
 
+### 🎨 Design
+- 8 tema, kasama ang **Simple** na ikaw ang pipili ng kulay
+- **Sariling layout** mula sa PNG o JPG, hanggang 6 bawat event
+- **Sariling frame** sa mga layout, pati sa GIF at boomerang, may gabay na mada-download
+- **Sulat sa ibabaw ng frame:** pangalan, petsa o kahit anong text, dina-drag at pinipili ang font, laki at kulay
+- **Kalendaryo** na sumusunod sa kulay ng tema, sa Tagalog o English
+- **Kopyahin ang event:** parehong ayos, bagong petsa
+
 ### 🖨️ Print
+- **Kalidad at uri ng papel** sa loob ng app, pati ang buong settings ng printer mo
 - 2×6 strip at 4×6, patayo o pahiga
 - Auto print, dagdag na kopya, at reprint mula sa gallery
 - Limit ng papel bawat session at bawat event
@@ -95,7 +117,7 @@ Kusang lumalabas ang pangalan ng event at petsa. Puwedeng ilagay ang **sariling 
 
 ## Paano mag-install
 
-1. Pindutin ang [**Releases**](../../releases/latest) at i-download ang `NgitiMo-Setup-1.1.1.exe` sa ilalim ng **Assets**.
+1. Pindutin ang [**Releases**](../../releases/latest) at i-download ang `NgitiMo-Setup-1.3.0.exe` sa ilalim ng **Assets**.
 2. Buksan ang file. Kapag lumabas ang *"Windows protected your PC"*, pindutin ang **More info**, tapos **Run anyway**.
 3. Buksan ang NgitiMo at pindutin ang **Simulan ang FREE TRIAL**. Kailangan ng internet dito lang.
 
