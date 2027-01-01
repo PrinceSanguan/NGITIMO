@@ -10,7 +10,7 @@ Kasal, debut, birthday, fiesta, Pasko, Bagong Taon. Isaksak ang camera at printe
 [![I-download para sa Windows](https://img.shields.io/badge/I--download-Windows%20PC-2336D6?style=for-the-badge)](../../releases/latest)
 &nbsp;
 ![Windows 10 at 11](https://img.shields.io/badge/Windows-10%20at%2011-10153F?style=for-the-badge)
-![Version](https://img.shields.io/badge/version-1.3.0-10153F?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-1.4.0-10153F?style=for-the-badge)
 ![Offline](https://img.shields.io/badge/gumagana-offline-2336D6?style=for-the-badge)
 ![Free trial](https://img.shields.io/badge/FREE%20TRIAL-24%20oras-FFD91F?style=for-the-badge)
 
@@ -23,7 +23,9 @@ Kasal, debut, birthday, fiesta, Pasko, Bagong Taon. Isaksak ang camera at printe
 ## Bakit NgitiMo?
 
 - 🎪 **3 hakbang lang ang setup.** Camera, printer, unang event. Tapos isang malaking button: **Buksan ang booth**.
-- 🖨️ **Kusang nagpi-print.** 11 layout na 2×6 at 4×6, may bilang at limit ng papel.
+- 🖨️ **Kusang nagpi-print.** 14 na layout sa 2×6 at 4×6, may bilang at limit ng papel. Puwede ang dalawang printer na salitan.
+- 📸 **Cellphone bilang camera.** I-install ang kasamang **NgitiMo Camera** sa Android phone. Wi-Fi o hotspot lang, walang internet.
+- 🪪 **ID picture.** 2×2, 1×1, at passport size sa isang 4×6, isang kuha lang.
 - 🎨 **Sariling design, kahit libreng Canva.** I-upload ang PNG o JPG, at ang app ang hahanap ng pwesto ng mga litrato.
 - 📅 **May kalendaryo.** Isang malaking litrato at ang buong taon, may mga holiday ng Pilipinas.
 - 📱 **Makukuha ng bisita sa phone.** I-scan ang QR at i-download, kahit walang internet ang venue.
@@ -61,12 +63,15 @@ Kusang lumalabas ang pangalan ng event at petsa. Sa **Simple**, ikaw ang pipili 
 
 <img src="readme/layouts.png" alt="Mga bagong layout: strip na 2 kuha, 3 kuha, 6 na kuha, isang malaki, dalawang magkatabi, at may kalendaryo" width="100%">
 
-May 11 na layout mula 1 hanggang 6 na kuha. Kulang pa? Gumawa ng sarili mong layout na hanggang 9 na kuha: i-upload ang design na may berdeng kahon (`#00FF00`) o transparent na butas sa pwesto ng mga litrato.
+May 14 na layout: 11 na mula 1 hanggang 6 na kuha, at 3 na pang-ID (2×2 na 6 piraso, 1×1 na 15, at passport size na 8). Kulang pa? Gumawa ng sarili mong layout na hanggang 9 na kuha: i-upload ang design na may berdeng kahon (`#00FF00`) o transparent na butas sa pwesto ng mga litrato.
 
 ## Mga feature
 
 ### 📷 Pagkuha
 - USB webcam, capture card (HDMI), at Canon gamit ang EOS Webcam Utility, at Nikon gamit ang Nikon Webcam Utility; tinuturo ng app kung bakit hindi lumalabas ang Canon
+- **NgitiMo Camera:** Android phone (8 pataas) bilang camera, may flash, zoom, at front o back camera na kontrolado mula sa laptop
+- **DSLR sa USB (beta):** ang app ang pipindot sa shutter ng Canon EOS o Nikon na may Live View, para magamit ang flash
+- **Pareho ang timer sa bawat kuha**, kung gusto mo
 - **Photo** (hanggang 6 na kuha, o 9 sa sariling layout), **GIF**, at **Boomerang**
 - 7 kulay: Natural, B&W, Glam, Vintage, Warm, Cool, Pop, at hanggang 6 na sariling LUT (.cube)
 - 16 na stickers na dina-drag, pinapalaki at iniikot ng bisita, at hanggang 12 na sarili mong sticker
@@ -89,6 +94,8 @@ May 11 na layout mula 1 hanggang 6 na kuha. Kulang pa? Gumawa ng sarili mong lay
 ### 🖨️ Print
 - **Kalidad at uri ng papel** sa loob ng app, pati ang buong settings ng printer mo
 - 2×6 strip at 4×6, patayo o pahiga
+- **ID picture** sa totoong sukat, may gabay sa paggupit
+- **Dalawang printer, salitan:** kapag may problema ang isa, sa kabila muna
 - Auto print, dagdag na kopya, at reprint mula sa gallery
 - Limit ng papel bawat session at bawat event
 - Gumagana sa mga printer ng Windows; may test print at pang-ayos ng sukat
@@ -117,7 +124,7 @@ May 11 na layout mula 1 hanggang 6 na kuha. Kulang pa? Gumawa ng sarili mong lay
 
 ## Paano mag-install
 
-1. Pindutin ang [**Releases**](../../releases/latest) at i-download ang `NgitiMo-Setup-1.3.0.exe` sa ilalim ng **Assets**.
+1. Pindutin ang [**Releases**](../../releases/latest) at i-download ang `NgitiMo-Setup-1.4.0.exe` sa ilalim ng **Assets**.
 2. Buksan ang file. Kapag lumabas ang *"Windows protected your PC"*, pindutin ang **More info**, tapos **Run anyway**.
 3. Buksan ang NgitiMo at pindutin ang **Simulan ang FREE TRIAL**. Kailangan ng internet dito lang.
 
@@ -152,7 +159,13 @@ Hindi. Kailangan lang ito sa pagsisimula ng trial, sa pag-activate, at sa update
 <details>
 <summary><b>Puwede ba ang Canon DSLR o mirrorless?</b></summary>
 <br>
-Oo, bilang webcam gamit ang EOS Webcam Utility Pro ng Canon (libre ang 720p), o gamit ang capture card na mas malinaw. Isara muna ang EOS Utility, dahil hawak nito ang camera; sasabihin ito ng app. Wala pa ang direktang pagkontrol ng ISO, shutter, at aperture mula sa app.
+Oo, bilang webcam gamit ang EOS Webcam Utility Pro ng Canon (libre ang 720p), o gamit ang capture card na mas malinaw. Isara muna ang EOS Utility, dahil hawak nito ang camera; sasabihin ito ng app. Mula 1.4, puwede ring direkta sa USB ang Canon EOS at Nikon na may Live View (<b>beta</b>), para ang app ang pumindot sa shutter at magamit ang flash. Subukan muna ito sa camera mo bago ang event. Ang ISO, shutter speed, at aperture ay sa camera mismo inaayos.
+</details>
+
+<details>
+<summary><b>Paano gawing camera ang cellphone?</b></summary>
+<br>
+Ikonekta ang laptop at ang Android phone sa iisang Wi-Fi o hotspot. Sa NgitiMo, pumunta sa Settings › Camera at piliin ang NgitiMo Camera (cellphone). I-scan ang QR para ma-install ang app, tapos i-type sa phone ang 6 na numerong nasa laptop. Hindi pa puwede ang iPhone.
 </details>
 
 <details>
@@ -176,7 +189,7 @@ Wala. Nasa PC mo lang ang lahat ng litrato. Ang Device ID, version, at key lang 
 <details>
 <summary><b>May version ba para sa phone o Mac?</b></summary>
 <br>
-Windows lang muna sa ngayon.
+Windows lang muna ang mismong photobooth. Ang NgitiMo Camera sa Android ay pang-camera lang ng booth sa laptop.
 </details>
 
 ---
@@ -188,6 +201,6 @@ Windows lang muna sa ngayon.
 **NgitiMo Photobooth** · Created by **Student Web Solutions**<br>
 [Facebook: Student Web Solutions](https://www.facebook.com/studentwebsolutions/)
 
-<sub>© 2026 Student Web Solutions. All rights reserved.</sub>
+<sub>© 2026–2027 Student Web Solutions. All rights reserved.</sub>
 
 </div>
